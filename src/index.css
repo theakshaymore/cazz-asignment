@@ -1,0 +1,65 @@
+/* Reset / base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background: #f4f8fb;
+}
+
+/* Calendar grid helper */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-collapse: collapse;
+}
+
+.calendar-cell {
+  min-height: 76px;
+  border: 1px solid #e6e8ef;
+  position: relative;
+}
+
+/* Highlight for 'today' cell */
+.calendar-cell.today {
+  background: #fff8e1;
+}
+
+/* Selected range highlight */
+.calendar-cell.selected {
+  background: #b3e5fc;
+}
+
+/* Task bar baseline */
+.task-bar {
+  min-height: 32px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 15px;
+  border: 2px solid #e2e2e2;
+  overflow: hidden;
+  cursor: grab;
+}
+
+.task-bar span.category {
+  margin-left: 7px;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+/* Resize handle style */
+.task-bar-handle {
+  cursor: ew-resize;
+  width: 8px;
+  height: 86%;
+  background: #bbb6;
+}
